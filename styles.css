@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;500;700&display=swap');:root{--g:#d7b56c}*{box-sizing:border-box}body{margin:0;background:#08080b;color:#f5efdf;font-family:Montserrat,Arial,sans-serif}.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")} .topline,footer,header{display:flex;justify-content:space-between;padding:16px 4vw;color:#9b8a6b;font-size:9px;letter-spacing:.2em;border-bottom:1px solid #2a241b}.welcome{min-height:85vh;display:grid;place-items:center;overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 80%,#3a2414,#08080b 70%)}.spot{position:absolute;top:-10%;height:100%;width:25%;filter:blur(35px);opacity:.22;background:linear-gradient(#fff0b5,transparent)}.spot.a{left:12%;transform:rotate(25deg)}.spot.b{right:12%;transform:rotate(-25deg)}.hero{text-align:center;position:relative;width:min(680px,92vw);padding:35px 0}.eyebrow,.hero>p:first-child{font-size:10px;letter-spacing:.35em;color:var(--g)}.ticket{width:min(440px,90vw);margin:25px auto;padding:25px;border:1px solid var(--g);background:linear-gradient(130deg,#211a10,#08080a,#2a2014);box-shadow:0 0 45px #d7b56c22;transform:rotate(-1deg);animation:float 5s infinite ease-in-out}.ticket small{font-size:8px;letter-spacing:.2em;color:#c9ac70}.ticket p{font-size:11px;letter-spacing:.3em;color:#e9d6aa}.ticket h1{font:600 clamp(48px,9vw,78px)/.8 'Cormorant Garamond';margin:16px}.ticket em,.ending em{color:var(--g);font-style:normal}.star{font-size:26px;color:var(--g);margin-top:12px}.ticket hr{border:0;border-top:1px dashed #806a45;margin:20px 0}.invitation{font:600 21px/1.5 'Cormorant Garamond';max-width:640px;margin:22px auto;color:#f3e8d5}button{border:1px solid var(--g);background:linear-gradient(110deg,#ad8540,#ead69c,#a77c38);color:#17120a;padding:14px 24px;font-weight:700;font-size:10px;letter-spacing:.15em;cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}.note{display:block;margin-top:15px;color:#897c68;font-size:8px;letter-spacing:.2em}@keyframes float{50%{transform:translateY(-9px) rotate(1deg)}}.hidden{display:none!important}#show{max-width:1200px;margin:auto;padding:0 4vw 45px}header{padding:18px 0}header b{font:700 20px 'Cormorant Garamond';color:#f2e1be}.stage{height:min(52vw,480px);min-height:350px;position:relative;overflow:hidden;margin:24px 0;background:radial-gradient(ellipse at 50% 70%,#50301c,#160f13 48%,#060609);border:1px solid #46331e}.beams{position:absolute;inset:-35% 0;background:repeating-linear-gradient(105deg,transparent 0 13%,#fff1c522 14%,transparent 20%);filter:blur(18px);animation:sweep 6s infinite alternate}.haze{position:absolute;bottom:5%;width:100%;height:35%;background:radial-gradient(ellipse,#c6b4a333,transparent 70%);filter:blur(25px);animation:smoke 7s infinite alternate}.floor{position:absolute;bottom:0;height:17%;width:100%;background:linear-gradient(#33241c,#030304)}.performer{position:absolute;bottom:14%;left:50%;width:90px;height:220px;transform:translateX(-50%);filter:drop-shadow(0 0 18px #e6c77b55);animation:dance .7s infinite alternate}.performer i{position:absolute;display:block}.hat{top:10px;left:15px;width:58px;height:14px;background:#080808;border:1px solid #c5a56b;transform:rotate(-8deg)}.hat:after{content:'';position:absolute;left:16px;top:-20px;width:28px;height:22px;background:#111;border:1px solid #c5a56b}.head{top:28px;left:32px;width:28px;height:34px;border-radius:50%;background:#171313;border:1px solid #b79a67}.torso{top:63px;left:24px;width:46px;height:80px;background:linear-gradient(90deg,#111,#504236,#111);border:1px solid #b99b68;clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}.arm{top:70px;width:13px;height:76px;border-radius:10px;background:#171518;border:1px solid #b99b68;transform-origin:top}.arm.l{left:16px;animation:al .8s infinite alternate}.arm.r{right:14px;animation:ar .8s infinite alternate}.leg{top:139px;width:17px;height:75px;background:#101013;border:1px solid #ad905e;transform-origin:top}.leg.l{left:30px;animation:ll .7s infinite alternate}.leg.r{right:25px;animation:lr .7s infinite alternate}.stagecopy{position:absolute;bottom:6%;left:5%}.stagecopy small,article small{font-size:9px;letter-spacing:.2em;color:var(--g)}.stagecopy h2{font:600 clamp(30px,5vw,52px) 'Cormorant Garamond';margin:4px 0}.stagecopy p{font-size:10px;color:#b8a98d}.panel{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}.panel article{padding:20px;border:1px solid #332b20;background:#100e0d}.panel article p{font:18px/1.5 'Cormorant Garamond';color:#e9decb}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.controls button{padding:12px 14px}.controls label{font-size:9px;color:#b6a37f}.controls input{width:85px;accent-color:var(--g)}#status{font-size:9px;color:#9c8d73;margin:13px 0}.progress{height:3px;background:#30281d;margin-bottom:18px}.progress i{display:block;width:0;height:100%;background:var(--g)}aside article{margin:12px 0}.ending{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse,#4b3219,#08080b 70%)}.ending h2{font:600 clamp(55px,12vw,110px)/.85 'Cormorant Garamond'}.ending p{font:18px 'Cormorant Garamond';color:#c3b294}footer{border-top:1px solid #29231b;border-bottom:0;justify-content:center}@keyframes sweep{to{transform:translateX(12%) rotate(-5deg)}}@keyframes smoke{to{transform:translateX(15%) scale(1.3)}}@keyframes dance{to{transform:translateX(-50%) translateY(-8px) rotate(3deg)}}@keyframes al{to{transform:rotate(-25deg)}}@keyframes ar{to{transform:rotate(-85deg)}}@keyframes ll{to{transform:rotate(17deg)}}@keyframes lr{to{transform:rotate(-18deg)}}@media(max-width:700px){.panel{grid-template-columns:1fr}.stage{height:100vw;max-height:480px}.invitation{font-size:19px}header span:last-child{display:none}.ticket{margin:18px auto}}
+/* === MICHAEL: stylized stage performer, inspired by the supplied reference === */
+.performer{
+  width:112px;height:258px;bottom:12%;
+  filter:drop-shadow(0 0 13px #e8c96d66);
+  animation:mjBounce .62s ease-in-out infinite alternate;
+}
+/* Fedora: wide brim and tall crown */
+.performer .hat{
+  z-index:5;top:8px;left:18px;width:76px;height:8px;
+  background:#09090b;border:0;border-radius:50%;
+  box-shadow:0 2px 0 #aaa9a4,0 0 0 1px #777;
+  transform:rotate(-3deg);
+}
+.performer .hat:after{
+  left:19px;top:-31px;width:37px;height:31px;
+  background:linear-gradient(90deg,#111,#050506 65%,#252528);
+  border:3px solid #77797d;border-bottom:0;
+  clip-path:polygon(17% 0,83% 0,100% 100%,0 100%);
+}
+/* Face and dark curls/side hair */
+.performer .head{
+  z-index:3;top:29px;left:39px;width:34px;height:39px;
+  background:#b87948;border:0;border-radius:42% 42% 38% 38%;
+  box-shadow:inset 5px 0 #8d5637,inset -4px 0 #d18b56;
+}
+.performer .head:before{
+  content:"";position:absolute;left:5px;top:9px;width:24px;height:13px;
+  border-top:5px solid #101012;border-radius:50%;
+}
+.performer .head:after{
+  content:"";position:absolute;left:13px;top:22px;width:8px;height:7px;
+  border-bottom:3px solid #171012;border-radius:50%;
+}
+/* Gold military-style jacket with a white shirt stripe */
+.performer .torso{
+  z-index:2;top:68px;left:29px;width:55px;height:91px;
+  background:linear-gradient(90deg,#7b6424 0%,#b69a43 22%,#ddc66d 48%,#a88c35 78%,#66521e 100%);
+  border:2px solid #e1c66d;
+  clip-path:polygon(17% 0,83% 0,100% 100%,0 100%);
+  box-shadow:inset 0 0 0 2px #55431b;
+}
+.performer .torso:after{
+  content:"";position:absolute;left:23px;top:0;width:8px;height:88px;
+  background:#f5f1e5;border-radius:0 0 5px 5px;
+}
+.performer .arm{
+  z-index:1;top:75px;width:15px;height:83px;
+  border-radius:9px;background:linear-gradient(90deg,#66521d,#c1a44b,#8e742b);
+  border:1px solid #d0b65d;transform-origin:top center;
+}
+.performer .arm.l{left:23px;animation:mjLeftArm .72s ease-in-out infinite alternate}
+.performer .arm.r{right:18px;animation:mjRightArm .82s ease-in-out infinite alternate}
+.performer .arm.l:after{
+  content:"";position:absolute;left:-5px;bottom:-5px;width:20px;height:20px;
+  border-radius:50%;background:#f7f7f2;box-shadow:0 0 8px #fff8;
+}
+.performer .leg{
+  z-index:1;top:153px;width:19px;height:82px;
+  background:linear-gradient(90deg,#08090b,#202126,#08090b);
+  border:0;border-radius:3px;transform-origin:top center;
+}
+.performer .leg.l{left:39px;animation:mjLeftLeg .65s ease-in-out infinite alternate}
+.performer .leg.r{right:33px;animation:mjRightLeg .7s ease-in-out infinite alternate}
+.performer .leg:after{
+  content:"";position:absolute;bottom:-12px;left:-5px;width:29px;height:25px;
+  background:#f7f7f4;border-radius:7px 9px 11px 11px;
+  transform:rotate(10deg);box-shadow:0 0 8px #fff5;
+}
+@keyframes mjBounce{from{transform:translateX(-50%) translateY(0) rotate(-1deg)}to{transform:translateX(-50%) translateY(-7px) rotate(1deg)}}
+@keyframes mjLeftArm{from{transform:rotate(34deg)}to{transform:rotate(-28deg)}}
+@keyframes mjRightArm{from{transform:rotate(-22deg)}to{transform:rotate(43deg)}}
+@keyframes mjLeftLeg{from{transform:rotate(9deg)}to{transform:rotate(-12deg)}}
+@keyframes mjRightLeg{from{transform:rotate(-8deg)}to{transform:rotate(13deg)}}
+
+
+/* TRACK-SPECIFIC COSTUMES: classes are switched by app.js on each song. */
+.performer {
+  --coat-a:#80651f; --coat-b:#d5b957; --coat-c:#92742b;
+  --shirt:#f7f4e9; --trousers:#101114; --hat:#08090b;
+  --hat-trim:#a9a9a7; --glove:#fafaf5; --shoe:#fafaf5;
+}
+.performer .hat,.performer .hat:after {background:var(--hat);border-color:var(--hat-trim)}
+.performer .torso {background:linear-gradient(90deg,var(--coat-a),var(--coat-b) 48%,var(--coat-c))}
+.performer .torso:after {background:var(--shirt)}
+.performer .arm {background:linear-gradient(90deg,var(--coat-a),var(--coat-b),var(--coat-c))}
+.performer .arm.l:after {background:var(--glove)}
+.performer .leg {background:linear-gradient(90deg,var(--trousers),#292a2e,var(--trousers))}
+.performer .leg:after {background:var(--shoe)}
+
+/* 01 Opening — gold military-inspired stage jacket */
+.performer.look-gold {--coat-a:#75601f;--coat-b:#e0c86b;--coat-c:#92752c;--shirt:#fffdf4;--hat-trim:#c6ad66}
+/* 02 This Place Hotel — dramatic dark red */
+.performer.look-hotel {--coat-a:#4c1016;--coat-b:#a52b2c;--coat-c:#310d13;--shirt:#e7d9d3;--trousers:#09090b;--hat-trim:#a73a3b}
+/* 03 Another Part of Me — silver futuristic look */
+.performer.look-silver {--coat-a:#454b58;--coat-b:#c8cbd0;--coat-c:#737b88;--shirt:#fff;--trousers:#171a20;--hat-trim:#d5d7da}
+/* 04–05 Ballads — restrained black and white */
+.performer.look-ballad {--coat-a:#171719;--coat-b:#55545a;--coat-c:#202024;--shirt:#f6f2e9;--trousers:#09090b;--hat-trim:#b9b6ae}
+/* 06 Jackson 5 medley — retro burgundy and gold */
+.performer.look-motown {--coat-a:#4c1424;--coat-b:#bd9b51;--coat-c:#681b2c;--shirt:#f5e9d2;--trousers:#191317;--hat-trim:#d2b66f}
+/* 07 Rock with You — midnight blue */
+.performer.look-disco {--coat-a:#19264d;--coat-b:#7789c5;--coat-c:#29375f;--shirt:#f4e9ff;--trousers:#111321;--hat-trim:#b5bce0}
+/* 08 Human Nature — cool blue */
+.performer.look-blue {--coat-a:#172d48;--coat-b:#6388ad;--coat-c:#203e5d;--shirt:#e8f2ff;--trousers:#101722;--hat-trim:#b4c7dc}
+/* 09 Smooth Criminal — white suit, dark shirt and white fedora */
+.performer.look-smooth {--coat-a:#d7d5cf;--coat-b:#fffdf5;--coat-c:#b9b7b1;--shirt:#171719;--trousers:#e7e5df;--hat:#f2f0e8;--hat-trim:#aaa9a4;--glove:#fff;--shoe:#eeeae1}
+.performer.look-smooth .leg {background:linear-gradient(90deg,#c7c5bf,#f0eee7,#c7c5bf)}
+/* 10 Dirty Diana — black with red accents */
+.performer.look-rock {--coat-a:#101014;--coat-b:#4c171d;--coat-c:#09090c;--shirt:#eee9df;--trousers:#08090c;--hat-trim:#a83b42}
+/* 11 Thriller — signature red jacket */
+.performer.look-thriller {--coat-a:#740d16;--coat-b:#e13a36;--coat-c:#8d111c;--shirt:#171313;--trousers:#111114;--hat-trim:#d54a45}
+.performer.look-thriller .torso {border-color:#f0b0a2}
+/* 12 Band jam — neutral black */
+.performer.look-band {--coat-a:#17181c;--coat-b:#565a62;--coat-c:#202127;--shirt:#e9e9e7;--trousers:#090a0d;--hat-trim:#bfc1c4}
+/* 13 Working Day and Night — charcoal and amber */
+.performer.look-work {--coat-a:#28231a;--coat-b:#9b7839;--coat-c:#40301b;--shirt:#eee5d3;--trousers:#111113;--hat-trim:#c6a15a}
+/* 14 Beat It — red leather-inspired jacket */
+.performer.look-beatit {--coat-a:#72131b;--coat-b:#d83b35;--coat-c:#8b1c22;--shirt:#f4eee5;--trousers:#101114;--hat-trim:#d4a09a}
+/* 15 Billie Jean — black jacket, white shirt, bright glove and shoes */
+.performer.look-billie {--coat-a:#050506;--coat-b:#292a2e;--coat-c:#08090b;--shirt:#fff;--trousers:#09090b;--hat:#050506;--hat-trim:#d5d5d1;--glove:#fff;--shoe:#fff}
+.performer.look-billie .leg:before {content:"";position:absolute;bottom:8px;left:0;width:100%;height:10px;background:#fff}
+/* 16 Bad — black leather-inspired jacket with silver trim */
+.performer.look-bad {--coat-a:#09090b;--coat-b:#383a40;--coat-c:#101115;--shirt:#e9e8e4;--trousers:#08090b;--hat-trim:#bfc0c4}
+.performer.look-bad .torso {border-color:#aeb0b4}
+/* 17 Man in the Mirror — white shirt and dark trousers */
+.performer.look-mirror {--coat-a:#e4e0d4;--coat-b:#fffdf3;--coat-c:#c7c2b5;--shirt:#fff;--trousers:#171719;--hat:#151517;--hat-trim:#d1c7a8}
+.performer.look-mirror .torso {border-color:#f4eee0}
+.performer.look-mirror .arm {background:linear-gradient(90deg,#d1cbbb,#fffdf3,#c9c3b5)}
+
+/* Movement accents for signature numbers */
+.performer.look-smooth {animation-duration:1.05s}
+.performer.look-thriller {animation-duration:.48s}
+.performer.look-beatit {animation-duration:.52s}
+.performer.look-billie {animation-duration:.82s}
+.performer.look-mirror {animation-duration:1.25s}
+@media (prefers-reduced-motion: reduce) {
+  .performer,.performer .arm,.performer .leg {animation:none!important}
+}
+
+
+/* 04 I Just Can't Stop Loving You — soft ivory-and-gold duet look */
+.performer.look-duet {--coat-a:#8a7040;--coat-b:#e5d4a1;--coat-c:#a78a51;--shirt:#fff9e9;--trousers:#242126;--hat:#171519;--hat-trim:#e4d3a5;--glove:#fffdf5;--shoe:#f5edda}
+.performer.look-duet .torso {border-color:#f1dfb4;box-shadow:0 0 12px #e8d29a55}
+
+/* 05 She's Out of My Life — intimate black stage suit with a pale shirt */
+.performer.look-solo {--coat-a:#111216;--coat-b:#34363b;--coat-c:#17181c;--shirt:#eee9df;--trousers:#090a0d;--hat:#090a0d;--hat-trim:#a9a49a;--glove:#f8f5ed;--shoe:#e9e5dc}
+.performer.look-solo .torso {border-color:#b8aa8d}
