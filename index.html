@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08080b">
+  <title>ONE NIGHT — Michael Jackson Live at Wembley</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div><div class="topline"><span>ONE NIGHT ONLY</span><span>WEMBLEY · 16 JUL 1988</span></div>
+<main id="app">
+<section id="welcome" class="welcome">
+  <div class="spot a"></div><div class="spot b"></div><div class="hero">
+    <p class="eyebrow">A PRIVATE CONCERT EXPERIENCE</p>
+    <div class="ticket"><small>ADMIT ONE · № 001988</small><div class="star">✦</div><p>MICHAEL JACKSON</p><h1>LIVE AT<br><em>WEMBLEY</em></h1><small>LONDON · 16 JULY 1988</small><hr><small>BAD WORLD TOUR · ONE NIGHT ONLY</small></div>
+    <p class="invitation">Я знаю, что ты очень хотела бы посетить концерт Майкла. Поэтому для тебя я сделал билет на его концерт. Листай страницы альбома строго по подсказкам на сайте, одень наушники и наслаждайся :)))</p>
+    <button id="start">Начать концерт →</button><small class="note">Надень наушники · Убавь свет · Приготовь альбом</small>
+  </div>
+</section>
+<section id="show" class="hidden">
+  <header><b>MJ ✦ LIVE</b><span id="counter"></span><span>WEMBLEY STADIUM</span></header>
+  <div class="stage"><div class="beams"></div><div class="haze"></div><div class="floor"></div>
+    <div class="performer" id="performer" aria-label="Мультяшный Майкл Джексон">
+      <svg class="mj-figure" viewBox="0 0 240 430" role="img" aria-label="Майкл Джексон в сценическом костюме, с чёрными кудрями и федорой">
+        <defs>
+          <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#d99a70"/><stop offset="1" stop-color="#a96345"/></linearGradient>
+          <linearGradient id="jacket" x2="1"><stop stop-color="#151515"/><stop offset=".5" stop-color="#51452d"/><stop offset="1" stop-color="#111"/></linearGradient>
+          <linearGradient id="trouser" x2="1"><stop stop-color="#08090b"/><stop offset=".5" stop-color="#29282a"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+        </defs>
+        <!-- legs: independently animated at the hips -->
+        <g class="mj-leg mj-leg-left"><path d="M103 287 L94 371 Q91 386 82 395 L72 399 Q66 404 72 411 L112 411 Q120 406 114 396 L122 291Z" fill="url(#trouser)" stroke="#070708" stroke-width="3"/><path d="M74 397 Q91 393 114 400 L118 411 L70 411Z" fill="#f4f1e8"/><path d="M73 411 Q93 417 119 411" fill="none" stroke="#aaa" stroke-width="2"/></g>
+        <g class="mj-leg mj-leg-right"><path d="M129 289 L143 365 Q147 382 156 394 L169 400 Q177 405 171 412 L130 412 Q122 408 128 397 L112 291Z" fill="url(#trouser)" stroke="#070708" stroke-width="3"/><path d="M128 397 Q148 393 171 400 L176 412 L126 412Z" fill="#f4f1e8"/><path d="M126 412 Q149 417 176 412" fill="none" stroke="#aaa" stroke-width="2"/></g>
+        <!-- rear curls frame the face and remain visible below the hat -->
+        <g class="mj-hair-back" fill="#09090b" stroke="#020203" stroke-width="2">
+          <circle cx="91" cy="85" r="17"/><circle cx="103" cy="68" r="17"/><circle cx="121" cy="64" r="18"/><circle cx="140" cy="69" r="17"/><circle cx="153" cy="85" r="16"/>
+          <circle cx="91" cy="105" r="15"/><circle cx="151" cy="105" r="15"/><circle cx="94" cy="124" r="13"/><circle cx="149" cy="124" r="13"/>
+        </g>
+        <!-- arms pivot at shoulders -->
+        <g class="mj-arm mj-arm-left"><path d="M94 174 Q74 190 61 215 L36 230" fill="none" stroke="#25221a" stroke-width="22" stroke-linecap="round"/><path d="M94 174 Q74 190 61 215 L36 230" fill="none" stroke="#9b8050" stroke-width="3" stroke-linecap="round"/><path d="M31 218 Q19 211 14 221 Q9 233 21 241 Q31 248 42 236 L39 224Z" fill="#f6f4ee" stroke="#d4d0c8" stroke-width="2"/></g>
+        <g class="mj-arm mj-arm-right"><path d="M151 174 Q173 192 182 217 L169 250" fill="none" stroke="#242119" stroke-width="22" stroke-linecap="round"/><path d="M151 174 Q173 192 182 217 L169 250" fill="none" stroke="#9b8050" stroke-width="3" stroke-linecap="round"/><path d="M159 249 Q168 241 178 247 L177 261 Q169 269 158 260Z" fill="url(#skin)"/></g>
+        <!-- torso and jacket -->
+        <g class="mj-torso">
+          <path d="M91 151 L151 151 Q164 163 165 194 L158 291 Q122 304 83 291 L77 195 Q78 166 91 151Z" fill="url(#jacket)" stroke="#b79a60" stroke-width="3"/>
+          <path d="M111 154 L121 177 L132 154 L128 283 L115 283Z" fill="#f2eee4" stroke="#d5d0c5" stroke-width="2"/>
+          <path d="M110 154 L121 177 L132 154 L127 185 L120 195 L114 185Z" fill="#f7f4ed"/>
+          <path d="M86 190 L102 202 M158 190 L141 202" stroke="#d5b76e" stroke-width="3"/>
+          <circle cx="145" cy="218" r="3" fill="#d6b76f"/><circle cx="143" cy="239" r="3" fill="#d6b76f"/>
+        </g>
+        <!-- neck and face -->
+        <g class="mj-head">
+          <path d="M108 137 L108 158 Q120 170 134 157 L134 137Z" fill="url(#skin)"/>
+          <path d="M91 91 Q91 67 120 65 Q150 67 151 94 L146 132 Q140 151 121 153 Q101 148 96 131Z" fill="url(#skin)" stroke="#75452f" stroke-width="2"/>
+          <path d="M91 105 Q82 103 84 116 Q87 128 98 126" fill="url(#skin)" stroke="#75452f" stroke-width="2"/>
+          <path d="M146 105 Q157 103 156 116 Q153 128 145 126" fill="url(#skin)" stroke="#75452f" stroke-width="2"/>
+          <!-- recognizable dark curls / sideburns -->
+          <g fill="#09090b" stroke="#030304" stroke-width="2">
+            <path d="M91 83 Q80 69 91 57 Q101 48 108 58 Q119 45 128 56 Q142 48 151 62 Q161 74 151 91 L145 99 L141 83 Q130 91 120 81 Q107 91 98 83 L96 103 L88 112Z"/>
+            <circle cx="91" cy="101" r="10"/><circle cx="91" cy="116" r="9"/><circle cx="96" cy="130" r="8"/>
+            <circle cx="151" cy="101" r="10"/><circle cx="151" cy="116" r="9"/><circle cx="146" cy="130" r="8"/>
+            <path d="M94 125 Q90 143 103 151 L108 140 L103 125Z"/><path d="M147 125 Q151 143 138 151 L134 140 L139 125Z"/>
+          </g>
+          <!-- face details -->
+          <path d="M101 108 Q109 103 116 108 M126 108 Q134 103 141 108" fill="none" stroke="#39251e" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="109" cy="115" rx="3.5" ry="2.5" fill="#171313"/><ellipse cx="133" cy="115" rx="3.5" ry="2.5" fill="#171313"/>
+          <path d="M121 115 L117 129 L123 131" fill="none" stroke="#80503b" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M112 139 Q121 145 131 138" fill="none" stroke="#6f302b" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M106 145 Q120 151 136 144" fill="none" stroke="#e5b18c" stroke-width="2" opacity=".7"/>
+        </g>
+        <!-- fedora with visible hair beneath -->
+        <g class="mj-hat">
+          <path d="M78 69 L88 35 Q119 26 151 35 L163 69Z" fill="#08090b" stroke="#a9a9a9" stroke-width="4"/>
+          <path d="M67 72 Q120 82 174 72 L181 78 Q120 91 60 78Z" fill="#090a0b" stroke="#b9b9b9" stroke-width="3"/>
+          <path d="M88 62 L153 62" stroke="#353535" stroke-width="5"/>
+        </g>
+      </svg>
+    </div>
+    <div class="stagecopy"><small id="act"></small><h2 id="title"></h2><p id="subtitle"></p></div>
+  </div>
+  <div class="panel"><article><small>ПЕРЕД ВЫСТУПЛЕНИЕМ · ИСТОРИЧЕСКАЯ СПРАВКА</small><p id="fact"></p><small>Это авторская справка, не архивная цитата Майкла.</small></article>
+    <aside><div class="controls"><button id="play">▶ Слушать</button><button id="pause">Ⅱ Пауза</button><label>Громкость <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></label></div><p id="status">Аудиофайл ожидает подключения</p><div class="progress"><i id="progress"></i></div><article><small>СИНХРОНИЗАЦИЯ С ФИЗИЧЕСКИМ АЛЬБОМОМ</small><p id="turn"></p><small>Перелистывай только после сигнала сайта.</small></article><button id="next" disabled>Следующая страница →</button></aside>
+  </div>
+</section>
+<section id="end" class="hidden ending"><small>THE FINAL BOW</small><h2>THANK YOU<br><em>WEMBLEY</em></h2><p>Концерт завершён. Но этот вечер останется с тобой.</p><button id="restart">Вернуться к билету ↺</button></section>
+</main><footer>FAN-MADE GIFT · NOT AFFILIATED WITH MICHAEL JACKSON ESTATE</footer><audio id="audio" preload="none"></audio><script src="app.js"></script>
+</body></html>
